@@ -13,3 +13,5 @@ We've used cargo-wix to create the Windows Installer. Further instructions for i
 * Option for forcing the executable to update  `tmc --force-update <commands>`
 
 * Autocomplete for commands on Windows.
+
+* Readme: Animated GIFs of using the interactive menu with different commands.
